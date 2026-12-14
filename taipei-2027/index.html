@@ -396,6 +396,8 @@
       nightmarket: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Nanya_Night_Market.jpg/960px-Nanya_Night_Market.jpg",
       science: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/National_Taiwan_Science_Education_Center.jpg/960px-National_Taiwan_Science_Education_Center.jpg",
       linfamily: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2020_Three-house_Courtyard_%28Lin_Family_Mansion_and_Garden%29_a.jpg/960px-2020_Three-house_Courtyard_%28Lin_Family_Mansion_and_Garden%29_a.jpg",
+      amusement: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E5%8F%B0%E5%8C%97%E5%85%92%E7%AB%A5%E6%96%B0%E6%A8%82%E5%9C%92_%2830641681438%29.jpg/960px-%E5%8F%B0%E5%8C%97%E5%85%92%E7%AB%A5%E6%96%B0%E6%A8%82%E5%9C%92_%2830641681438%29.jpg",
+      syntrend: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Chinese_New_Year_decorations_on_Syntrend_Creative_Park_20200112.jpg/960px-Chinese_New_Year_decorations_on_Syntrend_Creative_Park_20200112.jpg",
       airport: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Exterior_of_Terminal_1%2C_Taoyuan_Airport_20141230.jpg/960px-Exterior_of_Terminal_1%2C_Taoyuan_Airport_20141230.jpg"
     };
 
@@ -416,43 +418,44 @@
         ],
         strip: [
           { href: "#stay", s: "1/8(금) 밤 · DAY 0", t: "출국 · 밤 체크인", p: "20:50 김해 출발 → 22:30 도착 · 숙소 입실" },
-          { href: "#day1", s: "1/9(토) · DAY 1", t: "시내 · 외사촌", p: "시먼딩 · 공룡박물관 · 장즈추이 저녁" },
-          { href: "#day2", s: "1/10(일) · DAY 2", t: "동물원 · 101", p: "판다 · 마오쿵 곤돌라 · 포켓몬센터" },
-          { href: "#day3", s: "1/11(월) · DAY 3", t: "과학관 · 공항", p: "짐 보관 · 스린 과학관 · 밤 공항행" },
+          { href: "#day1", s: "1/9(토) · DAY 1", t: "과학관 · 놀이공원", p: "스린 과학교육관 · 어린이신락원 · 외사촌 저녁" },
+          { href: "#day2", s: "1/10(일) · DAY 2", t: "동물원 · 101", p: "판다 · 마오쿵 곤돌라 · 난야 야시장" },
+          { href: "#day3", s: "1/11(월) · DAY 3", t: "피규어 · 포켓몬 · 공항", p: "시먼딩 · 삼창생활원구 · 포켓몬센터 · 밤 공항행" },
           { href: "#stay", s: "1/12(화) 새벽", t: "김해 귀국", p: "02:50 출발 → 06:10 김해 도착" }
         ],
         mapsEyebrow: "01 / DAY-BY-DAY RAINBOW MAPS & PHOTOS",
         mapsTitle: "일차별 무지개 동선 지도 & 장소 사진",
-        mapsDesc: "각 날짜마다 전용 지도를 따로 만들었어. 핀 색상은 이동 순서대로 무지개 색을 따라가며, 동선 선으로 이동 경로를 연결했어. 카드를 누르면 지도에서 바로 확대돼.",
+        mapsDesc: "월요일 휴관일을 피해 일정을 재배치했어. 핀 색상은 이동 순서대로 무지개 색을 따라가며, 카드를 누르면 지도에서 바로 확대돼.",
         legendTitle: "무지개 동선 순서",
         legendSteps: ["출발", "두 번째", "세 번째", "네 번째", "다섯 번째", "마무리"],
         dayHeaders: [
-          { t: "Day 1 · 1월 9일(토) — 시내 적응 & 외사촌 만남", s: "MRT 블루라인 중심 · 무리 없는 첫날 코스" },
-          { t: "Day 2 · 1월 10일(일) — 동물원 · 곤돌라 · 101 · 야시장", s: "태오 맞춤 하이라이트 · 판다 & 포켓몬센터" },
-          { t: "Day 3 · 1월 11일(월) — 과학관 · 정원 · 밤 공항 이동", s: "오전 체크아웃 짐 보관 후 알차게 보내고 1/12 02:50 귀국" }
+          { t: "Day 1 · 1월 9일(토) — 과학교육관 · 어린이신락원 & 외사촌 만남", s: "토요일 정상 개관 · 초2 남아 체험·놀이 집중 코스" },
+          { t: "Day 2 · 1월 10일(일) — 동물원 · 곤돌라 · 101 · 야시장", s: "일요일 정상 운영(마오쿵 포함) · 태오 하이라이트" },
+          { t: "Day 3 · 1월 11일(월) — 시먼딩 · 삼창(로봇·피규어) · 포켓몬 · 공항", s: "월요일 연중무휴 명소 위주 · 휴관 걱정 없는 막날" }
         ],
         orderLabel: "순서",
         gmapLabel: "구글 지도 ↗",
         gmapPopup: "구글 지도 열기 ↗",
         days: {
           day1: [
-            { time: "1/9 09:30", title: "반차오 숙소 출발", desc: "여유롭게 기상 후 반차오·장즈추이 로컬 조식으로 첫날 시작", lat: 24.9982, lng: 121.4525, img: PHOTOS.banqiao },
-            { time: "1/9 10:30", title: "시먼딩 · 시먼역", desc: "MRT 블루라인으로 이동. 시먼딩 거리 산책 및 점심(우육면)", lat: 25.0421, lng: 121.5082, img: PHOTOS.ximending },
-            { time: "1/9 14:00", title: "국립 타이완 박물관 (공룡·화석)", desc: "비 와도 쾌적한 실내 박물관. 공룡·자연사 전시로 아이 집중도 최고", lat: 25.0428, lng: 121.5150, img: PHOTOS.museum },
-            { time: "1/9 17:30", title: "장즈추이역 (외사촌 상봉 · 저녁)", desc: "외사촌 계신 장즈추이역으로 이동해 반가운 저녁 식사", lat: 25.0300, lng: 121.4724, img: PHOTOS.banqiao }
+            { time: "1/9 09:30", title: "반차오 숙소 출발", desc: "반차오·장즈추이 로컬 조식 후 스린 방면으로 이동", lat: 24.9982, lng: 121.4525, img: PHOTOS.banqiao },
+            { time: "1/9 10:15", title: "국립대만과학교육관 (스린)", desc: "토요일 정상 개관. 체험형 과학 전시로 초2 아이 집중도 최고", lat: 25.0962, lng: 121.5166, img: PHOTOS.science },
+            { time: "1/9 13:30", title: "타이베이 어린이신락원 (놀이공원)", desc: "과학교육관 바로 옆 도보권. 아이 눈높이 놀이기구 천국", lat: 25.0972, lng: 121.5149, img: PHOTOS.amusement },
+            { time: "1/9 17:30", title: "장즈추이역 (외사촌 상봉 · 저녁)", desc: "외사촌 계신 장즈추이역으로 복귀해 반가운 저녁 식사", lat: 25.0300, lng: 121.4724, img: PHOTOS.banqiao }
           ],
           day2: [
             { time: "1/10 09:00", title: "반차오 숙소 출발", desc: "MRT 블루라인 탑승 후 중샤오푸싱역에서 원후선 환승", lat: 24.9982, lng: 121.4525, img: PHOTOS.banqiao },
             { time: "1/10 09:50", title: "타이베이 시립 동물원 (판다관)", desc: "판다·펭귄관과 원내 관람열차. 넓어서 오전 집중 관람 추천", lat: 24.9983, lng: 121.5810, img: PHOTOS.zoo },
-            { time: "1/10 13:30", title: "마오쿵 곤돌라", desc: "동물원 바로 옆 승강장에서 투명 바닥 크리스탈 캐빈 탑승", lat: 24.9971, lng: 121.5778, img: PHOTOS.maokong },
-            { time: "1/10 16:00", title: "타이베이 101 & 포켓몬센터", desc: "초고속 엘리베이터·전망대 구경 후 신광삼월 A11 포켓몬센터", lat: 25.0339, lng: 121.5645, img: PHOTOS.taipei101 },
-            { time: "1/10 20:30", title: "반차오 난야 야시장", desc: "숙소 근처 로컬 야시장에서 간식·버블티 즐기며 하루 마무리", lat: 25.0067, lng: 121.4547, img: PHOTOS.nightmarket }
+            { time: "1/10 13:30", title: "마오쿵 곤돌라", desc: "일요일 정상 운영. 동물원 옆 승강장에서 투명 바닥 캐빈 탑승", lat: 24.9971, lng: 121.5778, img: PHOTOS.maokong },
+            { time: "1/10 16:30", title: "타이베이 101 전망대", desc: "초고속 엘리베이터와 거대 방진추 관람, 시내 야경 감상", lat: 25.0339, lng: 121.5645, img: PHOTOS.taipei101 },
+            { time: "1/10 20:00", title: "반차오 난야 야시장", desc: "숙소 근처 로컬 야시장에서 간식·버블티 즐기며 하루 마무리", lat: 25.0067, lng: 121.4547, img: PHOTOS.nightmarket }
           ],
           day3: [
             { time: "1/11 09:30", title: "숙소 체크아웃 · 짐 보관", desc: "반차오 호텔 프런트에 캐리어 무료 보관 후 가볍게 출발", lat: 24.9982, lng: 121.4525, img: PHOTOS.banqiao },
-            { time: "1/11 10:15", title: "국립대만과학교육관 (스린)", desc: "비 와도 하루 종일 놀기 좋은 대형 과학 체험관 · 천문관", lat: 25.0962, lng: 121.5166, img: PHOTOS.science },
-            { time: "1/11 14:30", title: "반차오 임가화원 (오후 산책)", desc: "반차오 전통 정원 산책 및 주변 로컬 간식·기념품 쇼핑", lat: 25.0112, lng: 121.4548, img: PHOTOS.linfamily },
-            { time: "1/11 18:00", title: "장즈추이 · 반차오 (저녁 · 짐 수령)", desc: "마지막 저녁 식사 및 외사촌 티타임 후 호텔에서 짐 수령", lat: 25.0300, lng: 121.4724, img: PHOTOS.banqiao },
+            { time: "1/11 10:15", title: "시먼딩 · 시먼역", desc: "연중무휴. 시먼딩 거리 구경 및 점심(우육면·지파이)", lat: 25.0421, lng: 121.5082, img: PHOTOS.ximending },
+            { time: "1/11 13:30", title: "삼창생활원구 (로봇·건담·피규어)", desc: "월요일 정상 영업! 대만판 아키하바라로 건담·레고·게임 천국", lat: 25.0454, lng: 121.5313, img: PHOTOS.syntrend },
+            { time: "1/11 16:00", title: "포켓몬센터 타이베이 (신광삼월 A11)", desc: "연중무휴. 태오가 제일 좋아할 대만 한정 포켓몬 굿즈 구경", lat: 25.0361, lng: 121.5673, img: PHOTOS.taipei101 },
+            { time: "1/11 18:30", title: "장즈추이 · 반차오 (저녁 · 짐 수령)", desc: "마지막 저녁 식사 및 외사촌 티타임 후 호텔에서 짐 수령", lat: 25.0300, lng: 121.4724, img: PHOTOS.banqiao },
             { time: "1/11 23:30", title: "타오위안 공항 T1 도착", desc: "우버·택시로 공항 이동 → 1/12 02:50 제주항공 7C6164 귀국", lat: 25.0811, lng: 121.2342, img: PHOTOS.airport }
           ]
         },
@@ -520,43 +523,44 @@
         ],
         strip: [
           { href: "#stay", s: "1/8(五) 晚 · DAY 0", t: "抵達 · 夜間入住", p: "20:50 金海起飛 → 22:30 抵達 · 前往板橋飯店" },
-          { href: "#day1", s: "1/9(六) · DAY 1", t: "市區 · 表親相聚", p: "西門町 · 恐龍博物館 · 江子翠站晚餐" },
-          { href: "#day2", s: "1/10(日) · DAY 2", t: "動物園 · 101", p: "貓熊 · 貓空纜車 · 寶可夢中心" },
-          { href: "#day3", s: "1/11(一) · DAY 3", t: "科教館 · 返程", p: "寄放行李 · 士林科教館 · 深夜赴機場" },
+          { href: "#day1", s: "1/9(六) · DAY 1", t: "科教館 · 兒童新樂園", p: "士林科教館 · 兒童新樂園 · 江子翠站晚餐" },
+          { href: "#day2", s: "1/10(日) · DAY 2", t: "動物園 · 101", p: "貓熊 · 貓空纜車 · 湳雅夜市" },
+          { href: "#day3", s: "1/11(一) · DAY 3", t: "三創 · 寶可夢 · 返程", p: "西門町 · 三創園區 · 寶可夢中心 · 深夜赴機場" },
           { href: "#stay", s: "1/12(二) 凌晨", t: "返回釜山", p: "02:50 起飛 → 06:10 抵達金海機場" }
         ],
         mapsEyebrow: "01 / DAY-BY-DAY RAINBOW MAPS & PHOTOS",
         mapsTitle: "每日彩虹路線地圖與景點照片",
-        mapsDesc: "為三天行程分別製作了獨立地圖。標記顏色依造訪順序採用彩虹色系，並以虛線串聯移動動線。點擊卡片即可在地圖上自動縮放定位。",
+        mapsDesc: "已避開週一休館日重新調整順序。標記顏色依造訪順序採用彩虹色系，點擊卡片即可在地圖上自動縮放定位。",
         legendTitle: "彩虹路線順序",
         legendSteps: ["出發", "第2站", "第3站", "第4站", "第5站", "終點"],
         dayHeaders: [
-          { t: "Day 1 · 1月9日(六) — 台北市區適應 & 與表親晚餐", s: "以捷運板南線為主 · 輕鬆不趕行程" },
-          { t: "Day 2 · 1月10日(日) — 動物園 · 貓纜 · 101 · 夜市", s: "小二男生最愛 · 貓熊與寶可夢中心" },
-          { t: "Day 3 · 1月11日(一) — 科教館 · 林家花園 · 深夜赴機場", s: "上午退房寄放行李，充實遊玩後搭 1/12 02:50 班機返韓" }
+          { t: "Day 1 · 1月9日(六) — 士林科教館 · 兒童新樂園 & 與表親晚餐", s: "週六正常開放 · 小二男生最愛的科學體驗與遊樂園" },
+          { t: "Day 2 · 1月10日(日) — 動物園 · 貓纜 · 101 · 夜市", s: "週日正常營運（含貓纜）· 親子必玩精華路線" },
+          { t: "Day 3 · 1月11日(一) — 西門町 · 三創（模型·公仔）· 寶可夢 · 返程", s: "週一全年無休景點為主 · 完全不必擔心休館" }
         ],
         orderLabel: "順序",
         gmapLabel: "Google 地圖 ↗",
         gmapPopup: "開啟 Google 地圖 ↗",
         days: {
           day1: [
-            { time: "1/9 09:30", title: "板橋飯店出發", desc: "悠閒起床後，在板橋·江子翠當地早餐店享用台式早餐（蛋餅、豆漿）", lat: 24.9982, lng: 121.4525, img: PHOTOS.banqiao },
-            { time: "1/9 10:30", title: "西門町 · 捷運西門站", desc: "搭乘捷運板南線直達。漫步西門町商圈與享用午餐（牛肉麵等）", lat: 25.0421, lng: 121.5082, img: PHOTOS.ximending },
-            { time: "1/9 14:00", title: "國立臺灣博物館（恐龍·化石展）", desc: "下雨也舒適的室內博物館，恐龍與自然史展覽深受孩子喜愛", lat: 25.0428, lng: 121.5150, img: PHOTOS.museum },
+            { time: "1/9 09:30", title: "板橋飯店出發", desc: "享用板橋·江子翠在地早餐（蛋餅、豆漿）後出發前往士林", lat: 24.9982, lng: 121.4525, img: PHOTOS.banqiao },
+            { time: "1/9 10:15", title: "國立臺灣科學教育館（士林）", desc: "週六正常開館。互動式科學展覽非常適合小二男生", lat: 25.0962, lng: 121.5166, img: PHOTOS.science },
+            { time: "1/9 13:30", title: "臺北市立兒童新樂園", desc: "科教館步行即達。多項適合國小學童的遊樂設施", lat: 25.0972, lng: 121.5149, img: PHOTOS.amusement },
             { time: "1/9 17:30", title: "捷運江子翠站（與表親相聚晚餐）", desc: "返回表親居住的江子翠站周邊，共進溫馨晚餐與敘舊", lat: 25.0300, lng: 121.4724, img: PHOTOS.banqiao }
           ],
           day2: [
             { time: "1/10 09:00", title: "板橋飯店出發", desc: "搭捷運板南線至忠孝復興站轉乘文湖線", lat: 24.9982, lng: 121.4525, img: PHOTOS.banqiao },
             { time: "1/10 09:50", title: "臺北市立動物園（大貓熊館）", desc: "參觀貓熊館、企鵝館與搭乘園區遊園車，建議上午專心遊覽", lat: 24.9983, lng: 121.5810, img: PHOTOS.zoo },
-            { time: "1/10 13:30", title: "貓空纜車（動物園站）", desc: "於動物園旁搭乘透明地板水晶車廂，欣賞山景與台北盆地風光", lat: 24.9971, lng: 121.5778, img: PHOTOS.maokong },
-            { time: "1/10 16:00", title: "台北101 & 寶可夢中心台北", desc: "搭乘超高速電梯看景觀台，並前往新光三越 A11 寶可夢中心", lat: 25.0339, lng: 121.5645, img: PHOTOS.taipei101 },
-            { time: "1/10 20:30", title: "板橋湳雅夜市", desc: "回到住宿附近夜市品嚐在地小吃與珍珠奶茶，結束充實的一天", lat: 25.0067, lng: 121.4547, img: PHOTOS.nightmarket }
+            { time: "1/10 13:30", title: "貓空纜車（動物園站）", desc: "週日正常營運！於動物園旁搭乘透明地板水晶車廂", lat: 24.9971, lng: 121.5778, img: PHOTOS.maokong },
+            { time: "1/10 16:30", title: "台北101觀景台", desc: "搭乘超高速電梯看景觀台與巨大阻尼器，欣賞台北夜景", lat: 25.0339, lng: 121.5645, img: PHOTOS.taipei101 },
+            { time: "1/10 20:00", title: "板橋湳雅夜市", desc: "回到住宿附近夜市品嚐在地小吃與珍珠奶茶，結束充實的一天", lat: 25.0067, lng: 121.4547, img: PHOTOS.nightmarket }
           ],
           day3: [
             { time: "1/11 09:30", title: "飯店退房 · 寄放行李", desc: "將行李免費寄放於板橋飯店櫃檯後輕鬆出門", lat: 24.9982, lng: 121.4525, img: PHOTOS.banqiao },
-            { time: "1/11 10:15", title: "國立臺灣科學教育館（士林）", desc: "雨天備案首選！適合小二男童體驗科學互動與天文館", lat: 25.0962, lng: 121.5166, img: PHOTOS.science },
-            { time: "1/11 14:30", title: "板橋林本源園邸（林家花園）", desc: "晴天推薦散步景點，順道採買伴手禮與點心", lat: 25.0112, lng: 121.4548, img: PHOTOS.linfamily },
-            { time: "1/11 18:00", title: "江子翠 · 板橋（晚餐 · 領取行李）", desc: "最後晚餐並與表親喝茶道別，回飯店領取寄放行李", lat: 25.0300, lng: 121.4724, img: PHOTOS.banqiao },
+            { time: "1/11 10:15", title: "西門町 · 捷運西門站", desc: "全年無休。漫步西門町商圈與享用午餐（牛肉麵、雞排）", lat: 25.0421, lng: 121.5082, img: PHOTOS.ximending },
+            { time: "1/11 13:30", title: "三創生活園區（機器人·鋼彈·公仔）", desc: "週一正常營業！台灣版秋葉原，鋼彈、樂高、電玩模型天堂", lat: 25.0454, lng: 121.5313, img: PHOTOS.syntrend },
+            { time: "1/11 16:00", title: "寶可夢中心台北（新光三越 A11）", desc: "全年無休。挑選太吳最愛的台灣限定寶可夢周邊", lat: 25.0361, lng: 121.5673, img: PHOTOS.taipei101 },
+            { time: "1/11 18:30", title: "江子翠 · 板橋（晚餐 · 領取行李）", desc: "最後晚餐並與表親喝茶道別，回飯店領取寄放行李", lat: 25.0300, lng: 121.4724, img: PHOTOS.banqiao },
             { time: "1/11 23:30", title: "抵達桃園國際機場第一航廈", desc: "搭 Uber / 計程車前往機場，搭乘 1/12 02:50 濟州航空返韓", lat: 25.0811, lng: 121.2342, img: PHOTOS.airport }
           ]
         },

@@ -284,6 +284,7 @@
         <a href="#day1" id="nav-d1"></a>
         <a href="#day2" id="nav-d2"></a>
         <a href="#day3" id="nav-d3"></a>
+        <a href="#food" id="nav-food"></a>
         <a href="#stay" id="nav-stay"></a>
         <a href="#budget" id="nav-budget"></a>
         <a href="#check" id="nav-check"></a>
@@ -348,6 +349,15 @@
       </div>
     </section>
 
+    <section id="food">
+      <div class="sec-head">
+        <p class="eyebrow" id="food-eyebrow"></p>
+        <h2 id="food-title"></h2>
+        <p id="food-desc"></p>
+      </div>
+      <div class="grid-3" id="food-cards"></div>
+    </section>
+
     <section id="stay">
       <div class="sec-head">
         <p class="eyebrow" id="stay-eyebrow"></p>
@@ -407,7 +417,7 @@
         pageTitle: "김영은 · 김태오 대만 여행 계획서 (2027.01.08 – 01.12)",
         toggleBtn: "繁體中文",
         brandSub: "김영은 · 김태오 (김해 출발)",
-        nav: ["1일차", "2일차", "3일차", "숙소 · 공항", "예산", "준비물"],
+        nav: ["1일차", "2일차", "3일차", "먹거리", "숙소 · 공항", "예산", "준비물"],
         heroEyebrow: "2027.01.08 FRI – 01.12 TUE · 김해 왕복 최저가 확정안",
         heroTitle: "김영은 · 김태오<br>타이베이 3박 4일 계획서",
         heroDesc: "김해 출발 밤 출국 · 새벽 귀국 직항으로 토·일·월 풀 3일을 꽉 채우고,<br>외사촌 계신 <strong>장즈추이역</strong>(반차오)을 거점으로 편하게 움직이는 가족 코스.",
@@ -459,7 +469,39 @@
             { time: "1/11 23:30", title: "타오위안 공항 T1 도착", desc: "우버·택시로 공항 이동 → 1/12 02:50 제주항공 7C6164 귀국", lat: 25.0811, lng: 121.2342, img: PHOTOS.airport }
           ]
         },
-        stayEyebrow: "02 / STAY & AIRPORT TRANSFER",
+        foodEyebrow: "02 / TAIPEI MUST-EAT GUIDE",
+        foodTitle: "일차별 대만 맛도리 (아침 · 점심 · 저녁)",
+        foodDesc: "태오와 함께 부담 없이 즐기면서도 대만 현지 맛을 제대로 느낄 수 있는 동선별 추천 메뉴야.",
+        foodCards: [
+          {
+            tag: "Day 1 · 1/9(토) 스린 – 장즈추이",
+            h3: "로컬 조식 & 외사촌 열차오",
+            items: [
+              "<strong>아침</strong> — 동네 조식집 <strong>단빙(계란전병) + 따뜻한 또우장(콩물) + 요우티아오</strong> (2인 약 7,000–10,000원)",
+              "<strong>점심</strong> — 스린 <strong>대만식 우육면</strong> + 바삭한 <strong>총좌빙(파전병)</strong>",
+              "<strong>저녁</strong> — 장즈추이역 외사촌과 <strong>열차오(대만식 볶음 포차)</strong> 또는 1인 훠궈. 아이가 좋아하는 <strong>파인애플 새우튀김·계란볶음밥·공심채 볶음</strong> 추천"
+            ]
+          },
+          {
+            tag: "Day 2 · 1/10(일) 동물원 – 101 – 야시장",
+            h3: "딘타이펑 딤섬 & 난야 야시장",
+            items: [
+              "<strong>아침</strong> — 대만식 <strong>삼명치(햄치즈 토스트)</strong> 또는 <strong>판퇀(대만 주먹밥)</strong> + 밀크티",
+              "<strong>점심</strong> — 타이베이 101(또는 인근) <strong>딘타이펑 샤오롱바오 + 갈비계란볶음밥</strong> (초2 아이 최애 조합)",
+              "<strong>저녁 · 야식</strong> — 반차오 <strong>난야 야시장</strong> 투어 (바삭한 <strong>지파이</strong>, 큐브 스테이크, <strong>굴전(어아젠)</strong>, 흑당 버블티, 땅콩 아이스크림)"
+            ]
+          },
+          {
+            tag: "Day 3 · 1/11(월) 시먼딩 – 삼창 – 공항",
+            h3: "루로우판 · 철판구이 & 디저트",
+            items: [
+              "<strong>아침</strong> — 시먼딩 <strong>천천리 반숙 계란 루로우판</strong>(간장 돼지고기 덮밥) + <strong>아종면선 곱창국수</strong>(어른용)",
+              "<strong>점심</strong> — 삼창생활원구 인근 <strong>대만식 철판구이</strong> + 시먼딩 <strong>삼형매 망고·딸기 빙수</strong>",
+              "<strong>저녁 · 간식</strong> — 장즈추이 <strong>만두·소고기 볶음면</strong> 후 출발 전 <strong>누가크래커·펑리수</strong> 간식 챙기기"
+            ]
+          }
+        ],
+        stayEyebrow: "03 / STAY & AIRPORT TRANSFER",
         stayTitle: "숙소 확정안과 공항 이동",
         stayDesc: "2027년 1월 8일(금) 체크인 – 1월 11일(월) 체크아웃(3박) 기준 트립닷컴 실조회 결과야.",
         stayWarn: "<strong>체크인 · 짐 보관 전략 (3박으로 4일 활용)</strong><br>• 1월 8일(금) 밤 22:30 공항 도착이므로 입국 수속 후 <strong>23:30–24:00 숙소 체크인</strong>이 가능해. (심야 도착 사전 메시지 권장)<br>• 1월 11일(월) 오전 체크아웃 후 캐리어는 호텔 프런트에 무료 보관하고, 23:00경 짐을 찾아 공항으로 이동하면 3박 비용만으로 월요일 밤까지 온전히 쓸 수 있어.",
@@ -512,7 +554,7 @@
         pageTitle: "金泳垠 · 金太吳 台北旅遊計畫書 (2027.01.08 – 01.12)",
         toggleBtn: "한국어",
         brandSub: "金泳垠 · 金太吳（釜山金海出發）",
-        nav: ["第1天", "第2天", "第3天", "住宿 · 交通", "預算", "行前準備"],
+        nav: ["第1天", "第2天", "第3天", "美食", "住宿 · 交通", "預算", "行前準備"],
         heroEyebrow: "2027.01.08 週五 – 01.12 週二 · 釜山金海直飛超值方案",
         heroTitle: "金泳垠 · 金太吳<br>台北 4天3夜 親子旅遊計畫書",
         heroDesc: "搭乘紅眼直飛班機，完整玩足週六、週日、週一全三天，<br>以表親居住的<strong>捷運江子翠站</strong>（板橋）為據點的輕鬆親子行程。",
@@ -564,7 +606,39 @@
             { time: "1/11 23:30", title: "抵達桃園國際機場第一航廈", desc: "搭 Uber / 計程車前往機場，搭乘 1/12 02:50 濟州航空返韓", lat: 25.0811, lng: 121.2342, img: PHOTOS.airport }
           ]
         },
-        stayEyebrow: "02 / STAY & AIRPORT TRANSFER",
+        foodEyebrow: "02 / TAIPEI MUST-EAT GUIDE",
+        foodTitle: "每日必吃台灣美食清單（早 · 午 · 晚餐）",
+        foodDesc: "精選適合小二男孩同行、又能品嚐道地台灣滋味的沿線美食建議。",
+        foodCards: [
+          {
+            tag: "Day 1 · 1/9(六) 士林 – 江子翠",
+            h3: "台式早餐 & 與表親吃熱炒",
+            items: [
+              "<strong>早餐</strong> — 在地早餐店 <strong>蛋餅 + 熱豆漿 + 油條</strong>（2人約 150–220 台幣）",
+              "<strong>午餐</strong> — 士林 <strong>紅燒/清燉牛肉麵</strong> + 香酥<strong>蔥抓餅</strong>",
+              "<strong>晚餐</strong> — 江子翠站與表親聚餐吃<strong>台式熱炒</strong>或小火鍋（必點<strong>鳳梨蝦球、蛋炒飯、炒空心菜</strong>）"
+            ]
+          },
+          {
+            tag: "Day 2 · 1/10(日) 動物園 – 101 – 夜市",
+            h3: "鼎泰豐小籠包 & 湳雅夜市",
+            items: [
+              "<strong>早餐</strong> — 台式<strong>碳烤三明治</strong>或傳統<strong>飯糰</strong>配奶茶",
+              "<strong>午餐</strong> — 台北101 <strong>鼎泰豐小籠包 + 排骨蛋炒飯</strong>（小朋友最愛組合）",
+              "<strong>晚餐 · 宵夜</strong> — 板橋<strong>湳雅夜市</strong>掃街（大雞排、骰子牛、<strong>蚵仔煎</strong>、黑糖珍珠鮮奶、花生捲冰淇淋）"
+            ]
+          },
+          {
+            tag: "Day 3 · 1/11(一) 西門町 – 三創 – 機場",
+            h3: "滷肉飯 · 鐵板燒 & 芒果冰",
+            items: [
+              "<strong>早餐</strong> — 西門町 <strong>天天利半熟蛋滷肉飯</strong> + <strong>阿宗麵線</strong>",
+              "<strong>午餐</strong> — 三創周邊<strong>台式平價鐵板燒</strong> + 西門町<strong>芒果/草莓雪花冰</strong>",
+              "<strong>晚餐 · 伴手禮</strong> — 江子翠水餃/牛肉炒麵後，帶些<strong>牛軋餅、鳳梨酥</strong>當伴手禮"
+            ]
+          }
+        ],
+        stayEyebrow: "03 / STAY & AIRPORT TRANSFER",
         stayTitle: "確認住宿與機場接駁方式",
         stayDesc: "2027年1月8日(五)入住 – 1月11日(一)退房（共3晚），Trip.com 實際查詢結果。",
         stayWarn: "<strong>入住與行李寄放安排（只訂3晚、玩足4天）</strong><br>• 1月8日(五) 22:30 抵達桃園機場，入境後約 <strong>23:30–24:00 辦理入住</strong>（建議提前傳訊告知飯店深夜入住）。<br>• 1月11日(一) 上午退房後將行李免費寄放飯店櫃檯，晚上 23:00 取回後前往機場，不需多訂第4晚。",
@@ -698,7 +772,7 @@
       document.getElementById("langToggle").textContent = t.toggleBtn;
       document.getElementById("brand-sub").textContent = t.brandSub;
 
-      ["nav-d1", "nav-d2", "nav-d3", "nav-stay", "nav-budget", "nav-check"].forEach((id, i) => {
+      ["nav-d1", "nav-d2", "nav-d3", "nav-food", "nav-stay", "nav-budget", "nav-check"].forEach((id, i) => {
         document.getElementById(id).textContent = t.nav[i];
       });
 
@@ -726,6 +800,17 @@
       renderDayMap("day1", t);
       renderDayMap("day2", t);
       renderDayMap("day3", t);
+
+      document.getElementById("food-eyebrow").textContent = t.foodEyebrow;
+      document.getElementById("food-title").textContent = t.foodTitle;
+      document.getElementById("food-desc").textContent = t.foodDesc;
+      document.getElementById("food-cards").innerHTML = t.foodCards.map(c => `
+        <article class="panel">
+          <span class="tag">${c.tag}</span>
+          <h3>${c.h3}</h3>
+          <ul>${c.items.map(i => `<li>${i}</li>`).join("")}</ul>
+        </article>
+      `).join("");
 
       document.getElementById("stay-eyebrow").textContent = t.stayEyebrow;
       document.getElementById("stay-title").textContent = t.stayTitle;
